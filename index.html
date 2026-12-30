@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kamal Vemula — All Repo Links</title>
+<meta name="description" content="GitHub repos explained in simple Tanglish. Gym, Python, Tech, AI.">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg:#0a0e14;--card:#111722;--card2:#161e2e;--text:#eef2f8;--muted:#93a1b8;--accent:#2ee6a8;--accent2:#38bdf8;--border:#1f2a3d}
+  body{background:radial-gradient(900px 500px at 50% -10%,#123524 0%,var(--bg) 55%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;min-height:100vh;padding:28px 18px 48px}
+  .wrap{max-width:560px;margin:0 auto}
+  .avatar{width:84px;height:84px;border-radius:50%;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:800;color:#06281c;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 10px 34px rgba(46,230,168,.35)}
+  h1{text-align:center;font-size:26px;letter-spacing:.2px}
+  .handle{text-align:center;color:var(--accent);font-weight:600;margin-top:4px}
+  .tagline{text-align:center;color:var(--muted);margin-top:10px;font-size:15px;line-height:1.55}
+  .tags{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+  .tags span{border:1px solid var(--border);background:rgba(255,255,255,.03);padding:6px 12px;border-radius:999px;font-size:13px;color:var(--muted)}
+  .follow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0 8px}
+  .follow a{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px;border-radius:16px;text-decoration:none;font-weight:700;font-size:15px;color:#fff;transition:transform .15s ease,filter .15s ease}
+  .follow a:active{transform:scale(.98)}
+  .ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+  .yt{background:#e62117}
+  .section{margin:30px 0 14px;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .entry{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:20px;padding:20px;margin-bottom:14px;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+  .day{display:inline-block;background:rgba(46,230,168,.12);color:var(--accent);font-size:12px;font-weight:800;letter-spacing:1.2px;padding:5px 10px;border-radius:999px;text-transform:uppercase}
+  .entry h2{font-size:21px;margin-top:12px}
+  .entry .by{color:var(--muted);font-size:14px;margin-top:2px}
+  .entry p{color:#c7d2e4;line-height:1.6;margin-top:10px;font-size:15px}
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .links a{text-decoration:none;font-weight:700;font-size:14px;padding:11px 16px;border-radius:12px;transition:transform .15s ease}
+  .links a:active{transform:scale(.97)}
+  .repo{background:var(--accent);color:#06281c}
+  .video{background:rgba(255,255,255,.06);color:var(--text);border:1px solid var(--border)}
+  footer{text-align:center;color:var(--muted);font-size:13px;margin-top:34px;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="avatar">KV</div>
+  <h1>Kamal Vemula</h1>
+  <div class="handle">@jxt_kamal_</div>
+  <p class="tagline">GitHub repos, simple Tanglish lo explain chesthanu.<br>Posting the evidence.</p>
+  <div class="tags"><span>Gym</span><span>Python</span><span>Tech</span><span>AI</span></div>
+
+  <div class="follow">
+    <a class="ig" href="https://instagram.com/jxt_kamal_" target="_blank" rel="noopener">Instagram</a>
+    <a class="yt" href="https://youtube.com/@jxt_kamal" target="_blank" rel="noopener">YouTube</a>
+  </div>
+
+  <div class="section">All Repo Links</div>
+  <div id="entries"></div>
+
+  <footer>Ilanti information content kosam follow cheyandi.</footer>
+</div>
+
+<script>
+// Add new entries here — newest first.
+const ENTRIES = [
+  {
+    day: 1,
+    title: "Superpowers",
+    by: "by obra",
+    summary: "AI coding agent plan, test, debug cheyyadaniki 14 free skills. Code rayyaka mundu alochinchi, tappulu tagginchadaniki use avuthundi.",
+    repo: "https://github.com/obra/superpowers",
+    youtube: "https://youtube.com/shorts/6dRTArdhnlc",
+    instagram: ""
+  }
+];
+
+const box = document.getElementById("entries");
+ENTRIES.forEach(e => {
+  const el = document.createElement("article");
+  el.className = "entry";
+  let links = `<a class="repo" href="${e.repo}" target="_blank" rel="noopener">GitHub Repo ↗</a>`;
+  if (e.youtube) links += `<a class="video" href="${e.youtube}" target="_blank" rel="noopener">▶ YouTube Video</a>`;
+  if (e.instagram) links += `<a class="video" href="${e.instagram}" target="_blank" rel="noopener">▶ Instagram Reel</a>`;
+  el.innerHTML = `
+    <span class="day">Day ${e.day}</span>
+    <h2>${e.title}</h2>
+    <div class="by">${e.by}</div>
+    <p>${e.summary}</p>
+    <div class="links">${links}</div>`;
+  box.appendChild(el);
+});
+</script>
+</body>
+</html>
