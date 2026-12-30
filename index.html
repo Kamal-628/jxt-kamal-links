@@ -58,7 +58,7 @@
 // Add new entries here — newest first.
 const ENTRIES = [
   {
-    day: 2,
+    date: "30 Dec 2026",
     title: "UI UX Pro Max",
     by: "by nextlevelbuilder",
     summary: "AI agent ki professional design: 80 styles, 194 palettes, 141 UX rules. Boring AI websites ni premium ga marchadaniki use avuthundi.",
@@ -67,7 +67,7 @@ const ENTRIES = [
     instagram: ""
   },
   {
-    day: 1,
+    date: "30 Dec 2026",
     title: "Superpowers",
     by: "by obra",
     summary: "AI coding agent plan, test, debug cheyyadaniki 14 free skills. Code rayyaka mundu alochinchi, tappulu tagginchadaniki use avuthundi.",
@@ -85,7 +85,7 @@ ENTRIES.forEach(e => {
   if (e.youtube) links += `<a class="video" href="${e.youtube}" target="_blank" rel="noopener">▶ YouTube Video</a>`;
   if (e.instagram) links += `<a class="video" href="${e.instagram}" target="_blank" rel="noopener">▶ Instagram Reel</a>`;
   el.innerHTML = `
-    <span class="day">Day ${e.day}</span>
+    <span class="day">${e.date}</span>
     <h2>${e.title}</h2>
     <div class="by">${e.by}</div>
     <p>${e.summary}</p>
